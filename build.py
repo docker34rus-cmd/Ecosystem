@@ -11,4 +11,4 @@ subprocess.check_call([sys.executable, "-m", "PyInstaller", "--onefile", "--name
 os.makedirs("release", exist_ok=True)
 for name in os.listdir("dist"):
     shutil.copy(os.path.join("dist", name), "release")
-print("Готово: папка release")
+print("Done: see the release folder")
