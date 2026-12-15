@@ -1,0 +1,12 @@
+{
+  "password": "",
+  "host": "127.0.0.1",
+  "port": 8000,
+  "telegram": { "token": "", "owner_id": 0, "channel": "" },
+  "1c": { "url": "", "user": "", "password": "", "catalog": "Catalog_Контрагенты",
+    "goods": "Catalog_Номенклатура",
+    "prices": { "resource": "", "value": "Цена" },
+    "stock": { "resource": "", "value": "КоличествоBalance" } },
+  "avito": { "client_id": "", "client_secret": "" },
+  "crm": { "url": "", "token": "" }
+}
