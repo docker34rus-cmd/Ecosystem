@@ -1,16 +1,17 @@
 name: Сборка программы
 on:
   workflow_dispatch:
-  push:
-    tags: ["v*"]
 jobs:
   build:
     strategy:
+      fail-fast: false
       matrix:
         include:
           - {os: windows-latest, name: Windows}
           - {os: macos-latest, name: Mac}
     runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,5 +20,5 @@ jobs:
       - run: python build.py
       - uses: actions/upload-artifact@v4
         with:
-          name: Экосистема-${{ matrix.name }}
+          name: Ekosistema-${{ matrix.name }}
           path: release/*
